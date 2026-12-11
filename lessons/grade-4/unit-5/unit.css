@@ -1,0 +1,17 @@
+.unit-main { max-width: 1050px; margin: 0 auto; padding: 62px 24px 80px; }
+.unit-title { max-width: 850px; font-size: clamp(2.5rem,6vw,4.5rem); }
+.unit-title span { color: var(--purple); }
+.unit-intro { max-width: 720px; color: var(--muted); font-size: 1.12rem; line-height: 1.7; margin: 20px 0 38px; }
+.unit-panel { margin-top: 24px; padding: 28px; border: 1px solid var(--line); border-radius: 22px; background: white; }
+.unit-panel h2 { font-size: 1.65rem; }
+.unit-panel li { margin: 10px 0; color: var(--muted); line-height: 1.6; }
+.activity-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 22px; }
+.activity-card { padding: 20px; border-radius: 17px; background: #f5f3ff; }
+.activity-card span { color: var(--purple); font-weight: 900; letter-spacing: .1em; }
+.activity-card h3 { margin: 12px 0 7px; }
+.activity-card p, .grammar-panel p { color: var(--muted); line-height: 1.6; }
+.grammar-panel { background: #fff8ec; }
+.example { padding: 14px 18px; border-radius: 12px; background: white; color: var(--ink) !important; }
+.small-note { font-size: .88rem; }
+@media(max-width:700px) { .activity-grid { grid-template-columns: 1fr 1fr; } .unit-panel { padding: 21px; } }
+@media(max-width:440px) { .activity-grid { grid-template-columns: 1fr; } }
