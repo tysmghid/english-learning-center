@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+:root {
+  --ink: #202849;
+  --muted: #68718a;
+  --paper: #fffdf8;
+  --purple: #6957d9;
+  --line: #eceaf5;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: 'Nunito', 'Trebuchet MS', sans-serif; }
+a { color: inherit; text-decoration: none; }
+.site-header { min-height: 76px; padding: 16px max(6vw, 22px); display: flex; align-items: center; justify-content: space-between; gap: 20px; background: rgba(255,253,248,.94); border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 900; font-size: 1.05rem; }
+.brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 13px; color: white; background: var(--purple); font-size: 1.3rem; }
+nav { display: flex; gap: 26px; color: var(--muted); font-weight: 700; font-size: .94rem; }
+nav a:hover { color: var(--purple); }
+.hero { min-height: 440px; padding: 76px max(9vw, 24px); display: flex; align-items: center; justify-content: space-between; gap: 40px; overflow: hidden; background: radial-gradient(circle at 85% 30%, #eeeaff 0 16%, transparent 16.2%), linear-gradient(120deg,#f3f0ff,#fff8ec); }
+.hero-copy { max-width: 570px; }
+.eyebrow { margin: 0 0 12px; color: var(--purple); font-size: .76rem; font-weight: 900; letter-spacing: .16em; }
+h1 { margin: 0; font-size: clamp(3.1rem, 7vw, 5.6rem); line-height: .98; letter-spacing: -.05em; }
+h1 span { color: var(--purple); }
+.hero-text { max-width: 490px; margin: 22px 0 28px; color: var(--muted); font-size: 1.12rem; line-height: 1.7; }
+.button { display: inline-flex; align-items: center; gap: 18px; padding: 13px 21px; border-radius: 14px; font-weight: 900; }
+.button-primary { color: white; background: var(--purple); box-shadow: 0 9px 20px #6957d933; }
+.button-primary:hover { transform: translateY(-2px); }
+.hero-art { position: relative; width: 300px; height: 250px; flex: 0 0 300px; }
+.art-card { position: absolute; display: grid; place-items: center; width: 125px; height: 135px; border: 1px solid #ffffff; border-radius: 25px; background: white; box-shadow: 0 18px 45px #39305a18; font-size: 2.8rem; transform: rotate(-8deg); }
+.art-card small { color: var(--muted); font-size: .85rem; font-weight: 900; }
+.card-book { left: 8px; top: 30px; }
+.card-chat { right: 5px; top: 0; transform: rotate(8deg); }
+.card-star { right: 65px; bottom: 0; transform: rotate(5deg); }
+.section { padding: 76px max(9vw, 24px) 88px; }
+.section-heading { text-align: center; margin-bottom: 34px; }
+h2 { margin: 0 0 10px; font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -.035em; }
+.section-heading > p:last-child, .about-section > p { color: var(--muted); line-height: 1.7; }
+.grade-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+.grade-card { min-height: 190px; padding: 22px; display: flex; flex-direction: column; justify-content: flex-end; border-radius: 22px; border: 1px solid #ffffff; transition: transform .2s, box-shadow .2s; }
+.grade-card:hover { transform: translateY(-5px); box-shadow: 0 14px 30px #25204415; }
+.grade-number { margin-bottom: auto; font-size: 2.7rem; font-weight: 900; opacity: .5; }
+.grade-label { font-size: 1.3rem; font-weight: 900; }
+.grade-note { margin-top: 3px; color: #535b72; font-size: .9rem; }
+.grade-three { background: #e8f5ff; }.grade-four { background: #eeeaff; }.grade-five { background: #fff0df; }.grade-six { background: #e6f5e9; }
+.notice { min-height: 24px; text-align: center; color: var(--purple); font-weight: 800; }
+.about-section { padding: 45px max(9vw, 24px); display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; background: #f5f3ff; }
+.about-section > p { max-width: 560px; }
+.site-footer { padding: 24px max(6vw, 22px); display: flex; justify-content: space-between; gap: 15px; color: var(--muted); font-size: .9rem; }
+@media (max-width: 760px) {
+  .hero { padding-top: 58px; padding-bottom: 55px; flex-direction: column; align-items: flex-start; }
+  .hero-art { align-self: center; transform: scale(.88); transform-origin: top center; margin-bottom: -25px; }
+  .grade-grid { grid-template-columns: repeat(2,1fr); }
+  .about-section { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 440px) {
+  .site-header { align-items: flex-start; flex-direction: column; }
+  nav { gap: 18px; }
+  .grade-grid { gap: 12px; }
+  .grade-card { min-height: 160px; padding: 17px; }
+  .site-footer { flex-direction: column; }
+}
