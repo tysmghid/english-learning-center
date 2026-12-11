@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive English learning resources for elementary school students in Grades 3–6.">
+  <title>English Learning Center</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="English Learning Center home">
+      <span class="brand-mark">E</span>
+      <span>English Learning Center</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#classes">Explore classes</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN • PRACTICE • GROW</p>
+        <h1>English can be <span>fun!</span></h1>
+        <p class="hero-text">Explore English through activities, stories, songs, games, and speaking practice.</p>
+        <a class="button button-primary" href="#classes">Start learning <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card card-book">📚<small>Read</small></div>
+        <div class="art-card card-chat">💬<small>Speak</small></div>
+        <div class="art-card card-star">⭐<small>Shine</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="classes">
+      <div class="section-heading">
+        <p class="eyebrow">CHOOSE YOUR LEVEL</p>
+        <h2>Let's learn together</h2>
+        <p>Select your grade to explore the learning materials.</p>
+      </div>
+      <div class="grade-grid">
+        <a class="grade-card grade-three" href="#" data-grade="3">
+          <span class="grade-number">03</span><span class="grade-label">Grade 3</span><span class="grade-note">English basics</span>
+        </a>
+        <a class="grade-card grade-four" href="lessons/grade-4/unit-5/index.html">
+          <span class="grade-number">04</span><span class="grade-label">Grade 4</span><span class="grade-note">Explore Unit 5</span>
+        </a>
+        <a class="grade-card grade-five" href="#" data-grade="5">
+          <span class="grade-number">05</span><span class="grade-label">Grade 5</span><span class="grade-note">Coming soon</span>
+        </a>
+        <a class="grade-card grade-six" href="#" data-grade="6">
+          <span class="grade-number">06</span><span class="grade-label">Grade 6</span><span class="grade-note">Coming soon</span>
+        </a>
+      </div>
+      <p class="notice" id="grade-notice" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">ABOUT THIS WEBSITE</p>
+        <h2>A friendly place to practice English</h2>
+      </div>
+      <p>This learning center is being developed for elementary school students in Grades 3–6. Learning units will be added gradually, starting with Grade 4 Unit 5.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>English Learning Center</span>
+    <span>Learn something new every day ✨</span>
+  </footer>
+</body>
+</html>
